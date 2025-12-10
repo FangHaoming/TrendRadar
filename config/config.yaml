@@ -56,7 +56,7 @@ notification:
   # 不然轻则手机上收到奇怪的广告推送，重则存在更严重的安全隐患
   webhooks:
     feishu_url: "" # 飞书机器人的 webhook URL
-    dingtalk_url: "" # 钉钉机器人的 webhook URL
+    dingtalk_url: "https://oapi.dingtalk.com/robot/send?access_token=46fd429a7e54be059ccee017bafd89b1208ca1009a980068dc4499234d6c51e9" # 钉钉机器人的 webhook URL
     wework_url: "" # 企业微信机器人的 webhook URL
     telegram_bot_token: "" # Telegram Bot Token
     telegram_chat_id: "" # Telegram Chat ID
@@ -77,6 +77,26 @@ weight:
 
 # name 可以定义任意名称，只具有显示作用，即使项目运行了几天后，忽然改掉 name 也不会影响代码的正常运行
 platforms:
+  - id: "juejin"
+    name: "掘金"
+  - id: "github"
+    name: "GitHub"
+  - id: "hackernews"
+    name: "Hacker News"
+  - id: "v2ex"
+    name: "V2EX"
+  - id: "producthunt"
+    name: "ProductHunt"
+  - id: "sspai"
+    name: "少数派"
+  - id: "zhihu"
+    name: "知乎"
+  - id: "bilibili-hot-search"
+    name: "bilibili 热搜"
+  - id: "ithome"
+    name: "IT之家"
+  - id: "nowcoder"
+    name: "牛客网"
   - id: "toutiao"
     name: "今日头条"
   - id: "baidu"
@@ -85,8 +105,6 @@ platforms:
     name: "华尔街见闻"
   - id: "thepaper"
     name: "澎湃新闻"
-  - id: "bilibili-hot-search"
-    name: "bilibili 热搜"
   - id: "cls-hot"
     name: "财联社热门"
   - id: "ifeng"
@@ -97,5 +115,3 @@ platforms:
     name: "微博"
   - id: "douyin"
     name: "抖音"
-  - id: "zhihu"
-    name: "知乎"
